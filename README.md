@@ -2,6 +2,8 @@
 
 This repository contains a reproducible workflow for evaluating how standardized chemical data curation affects QSAR model reliability on public toxicity and ADME benchmarks.
 
+Repository URL: https://github.com/ostet87-lang/stdc-tox-curation
+
 ## Scope
 
 The workflow downloads raw datasets, applies stepwise chemical data curation, evaluates classical machine-learning and graph neural-network models under repeated stratified splits, performs robustness analyses, and exports publication-ready tables and figures.
