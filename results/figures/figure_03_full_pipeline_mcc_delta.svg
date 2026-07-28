@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.8235pt" height="931.515844pt" viewBox="0 0 516.8235 931.515844" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-28T11:08:38.021221</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 931.515844 
+L 516.8235 931.515844 
+L 516.8235 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 195.6635 897.56625 
+L 509.6235 897.56625 
+L 509.6235 19.02375 
+L 195.6635 19.02375 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 253.164891 897.56625 
+L 253.164891 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_1">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="253.164891" y="912.165125" transform="rotate(-0 253.164891 912.165125)">−0.15</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <path d="M 312.671764 897.56625 
+L 312.671764 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_2">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="312.671764" y="912.165125" transform="rotate(-0 312.671764 912.165125)">−0.10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <path d="M 372.178638 897.56625 
+L 372.178638 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_3">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="372.178638" y="912.165125" transform="rotate(-0 372.178638 912.165125)">−0.05</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <path d="M 431.685512 897.56625 
+L 431.685512 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_4">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="431.685512" y="912.165125" transform="rotate(-0 431.685512 912.165125)">0.00</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <path d="M 491.192385 897.56625 
+L 491.192385 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_5">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="491.192385" y="912.165125" transform="rotate(-0 491.192385 912.165125)">0.05</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #262626; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="352.6435" y="922.924594" transform="rotate(-0 352.6435 922.924594)">Mean MCC delta vs baseline</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 195.6635 853.183057 
+L 509.6235 853.183057 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_7">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="856.38612" transform="rotate(-0 187.3635 856.38612)">ClinTox | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 195.6635 842.05945 
+L 509.6235 842.05945 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_8">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="845.262512" transform="rotate(-0 187.3635 845.262512)">ClinTox | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <path d="M 195.6635 830.935843 
+L 509.6235 830.935843 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_9">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="834.138905" transform="rotate(-0 187.3635 834.138905)">ClinTox | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 195.6635 819.812235 
+L 509.6235 819.812235 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_10">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="823.015298" transform="rotate(-0 187.3635 823.015298)">SIDER_renal | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <path d="M 195.6635 808.688628 
+L 509.6235 808.688628 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_11">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="811.891691" transform="rotate(-0 187.3635 811.891691)">ClinTox | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11">
+      <path d="M 195.6635 797.565021 
+L 509.6235 797.565021 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_12">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="800.768083" transform="rotate(-0 187.3635 800.768083)">BBBP | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12">
+      <path d="M 195.6635 786.441414 
+L 509.6235 786.441414 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_13">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="789.644476" transform="rotate(-0 187.3635 789.644476)">BBBP | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_13">
+      <path d="M 195.6635 775.317806 
+L 509.6235 775.317806 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_14">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="778.520869" transform="rotate(-0 187.3635 778.520869)">SIDER_renal | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_14">
+      <path d="M 195.6635 764.194199 
+L 509.6235 764.194199 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_15">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="767.397262" transform="rotate(-0 187.3635 767.397262)">ToxCast_Aromatase | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_15">
+      <path d="M 195.6635 753.070592 
+L 509.6235 753.070592 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_16">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="756.273654" transform="rotate(-0 187.3635 756.273654)">SIDER_renal | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_16">
+      <path d="M 195.6635 741.946985 
+L 509.6235 741.946985 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_17">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="745.150047" transform="rotate(-0 187.3635 745.150047)">SIDER_hepatobiliary | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_17">
+      <path d="M 195.6635 730.823377 
+L 509.6235 730.823377 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_18">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="734.02644" transform="rotate(-0 187.3635 734.02644)">HIV | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_18">
+      <path d="M 195.6635 719.69977 
+L 509.6235 719.69977 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_19">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="722.902833" transform="rotate(-0 187.3635 722.902833)">HIV | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_19">
+      <path d="M 195.6635 708.576163 
+L 509.6235 708.576163 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_20">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="711.779225" transform="rotate(-0 187.3635 711.779225)">HIV | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_20">
+      <path d="M 195.6635 697.452556 
+L 509.6235 697.452556 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_21">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="700.655618" transform="rotate(-0 187.3635 700.655618)">HIV | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_21">
+      <path d="M 195.6635 686.328948 
+L 509.6235 686.328948 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_22">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="689.532011" transform="rotate(-0 187.3635 689.532011)">Tox21_AhR | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_22">
+      <path d="M 195.6635 675.205341 
+L 509.6235 675.205341 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_23">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="678.408404" transform="rotate(-0 187.3635 678.408404)">BBBP | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_23">
+      <path d="M 195.6635 664.081734 
+L 509.6235 664.081734 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_24">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="667.284796" transform="rotate(-0 187.3635 667.284796)">Tox21_AhR | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_24">
+      <path d="M 195.6635 652.958127 
+L 509.6235 652.958127 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_25">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="656.161189" transform="rotate(-0 187.3635 656.161189)">ToxCast_AhR | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_25">
+      <path d="M 195.6635 641.834519 
+L 509.6235 641.834519 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_26">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="645.037582" transform="rotate(-0 187.3635 645.037582)">Tox21_p53 | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_26">
+      <path d="M 195.6635 630.710912 
+L 509.6235 630.710912 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_27">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="633.913975" transform="rotate(-0 187.3635 633.913975)">ClinTox | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_27">
+      <path d="M 195.6635 619.587305 
+L 509.6235 619.587305 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_28">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="622.790368" transform="rotate(-0 187.3635 622.790368)">Tox21_p53 | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_28">
+      <path d="M 195.6635 608.463698 
+L 509.6235 608.463698 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_29">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="611.66676" transform="rotate(-0 187.3635 611.66676)">BBBP | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_29">
+      <path d="M 195.6635 597.340091 
+L 509.6235 597.340091 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_30">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="600.543153" transform="rotate(-0 187.3635 600.543153)">ToxCast_Aromatase | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_30">
+      <path d="M 195.6635 586.216483 
+L 509.6235 586.216483 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_31">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="589.419546" transform="rotate(-0 187.3635 589.419546)">BBBP | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_31">
+      <path d="M 195.6635 575.092876 
+L 509.6235 575.092876 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_32">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="578.295939" transform="rotate(-0 187.3635 578.295939)">ToxCast_AhR | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_32">
+      <path d="M 195.6635 563.969269 
+L 509.6235 563.969269 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_33">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="567.172331" transform="rotate(-0 187.3635 567.172331)">ToxCast_Aromatase | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_33">
+      <path d="M 195.6635 552.845662 
+L 509.6235 552.845662 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_34">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="556.048724" transform="rotate(-0 187.3635 556.048724)">Tox21_p53 | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_34">
+      <path d="M 195.6635 541.722054 
+L 509.6235 541.722054 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_35">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="544.925117" transform="rotate(-0 187.3635 544.925117)">SIDER_hepatobiliary | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_35">
+      <path d="M 195.6635 530.598447 
+L 509.6235 530.598447 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_36">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="533.80151" transform="rotate(-0 187.3635 533.80151)">Tox21_ARE | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_36">
+      <path d="M 195.6635 519.47484 
+L 509.6235 519.47484 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_37">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="522.677902" transform="rotate(-0 187.3635 522.677902)">Tox21_ARE | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_37">
+      <path d="M 195.6635 508.351233 
+L 509.6235 508.351233 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_38">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="511.554295" transform="rotate(-0 187.3635 511.554295)">Tox21_ARE | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_38">
+      <path d="M 195.6635 497.227625 
+L 509.6235 497.227625 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_39">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="500.430688" transform="rotate(-0 187.3635 500.430688)">SIDER_hepatobiliary | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_39">
+      <path d="M 195.6635 486.104018 
+L 509.6235 486.104018 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_40">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="489.307081" transform="rotate(-0 187.3635 489.307081)">Tox21_p53 | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_40">
+      <path d="M 195.6635 474.980411 
+L 509.6235 474.980411 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_41">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="478.183473" transform="rotate(-0 187.3635 478.183473)">Tox21_AhR | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_41">
+      <path d="M 195.6635 463.856804 
+L 509.6235 463.856804 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_42">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="467.059866" transform="rotate(-0 187.3635 467.059866)">SIDER_renal | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_42">
+      <path d="M 195.6635 452.733196 
+L 509.6235 452.733196 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_43">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="455.936259" transform="rotate(-0 187.3635 455.936259)">SIDER_renal | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_43">
+      <path d="M 195.6635 441.609589 
+L 509.6235 441.609589 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_44">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="444.812652" transform="rotate(-0 187.3635 444.812652)">ToxCast_Aromatase | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_44">
+      <path d="M 195.6635 430.485982 
+L 509.6235 430.485982 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_45">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="433.689044" transform="rotate(-0 187.3635 433.689044)">ToxCast_AhR | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_45">
+      <path d="M 195.6635 419.362375 
+L 509.6235 419.362375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_46">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="422.565437" transform="rotate(-0 187.3635 422.565437)">Tox21_p53 | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_46">
+      <path d="M 195.6635 408.238767 
+L 509.6235 408.238767 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_47">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="411.44183" transform="rotate(-0 187.3635 411.44183)">Tox21_ARE | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_47">
+      <path d="M 195.6635 397.11516 
+L 509.6235 397.11516 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_48">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="400.318223" transform="rotate(-0 187.3635 400.318223)">Tox21_ARE | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_48">
+      <path d="M 195.6635 385.991553 
+L 509.6235 385.991553 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_49">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="389.194615" transform="rotate(-0 187.3635 389.194615)">SIDER_hepatobiliary | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_49">
+      <path d="M 195.6635 374.867946 
+L 509.6235 374.867946 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_50">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="378.071008" transform="rotate(-0 187.3635 378.071008)">BBBP | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_50">
+      <path d="M 195.6635 363.744338 
+L 509.6235 363.744338 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_51">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="366.947401" transform="rotate(-0 187.3635 366.947401)">ToxCast_Aromatase | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="line2d_51">
+      <path d="M 195.6635 352.620731 
+L 509.6235 352.620731 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_52">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="355.823794" transform="rotate(-0 187.3635 355.823794)">SIDER_renal | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_47">
+     <g id="line2d_52">
+      <path d="M 195.6635 341.497124 
+L 509.6235 341.497124 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_53">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="344.700186" transform="rotate(-0 187.3635 344.700186)">ToxCast_Aromatase | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_48">
+     <g id="line2d_53">
+      <path d="M 195.6635 330.373517 
+L 509.6235 330.373517 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_54">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="333.576579" transform="rotate(-0 187.3635 333.576579)">Tox21_ARE | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_49">
+     <g id="line2d_54">
+      <path d="M 195.6635 319.249909 
+L 509.6235 319.249909 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_55">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="322.452972" transform="rotate(-0 187.3635 322.452972)">Tox21_p53 | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_50">
+     <g id="line2d_55">
+      <path d="M 195.6635 308.126302 
+L 509.6235 308.126302 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_56">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="311.329365" transform="rotate(-0 187.3635 311.329365)">SIDER_cardiac | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_51">
+     <g id="line2d_56">
+      <path d="M 195.6635 297.002695 
+L 509.6235 297.002695 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_57">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="300.205757" transform="rotate(-0 187.3635 300.205757)">HIV | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_52">
+     <g id="line2d_57">
+      <path d="M 195.6635 285.879088 
+L 509.6235 285.879088 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_58">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="289.08215" transform="rotate(-0 187.3635 289.08215)">HIV | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_53">
+     <g id="line2d_58">
+      <path d="M 195.6635 274.755481 
+L 509.6235 274.755481 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_59">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="277.958543" transform="rotate(-0 187.3635 277.958543)">Tox21_AhR | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_54">
+     <g id="line2d_59">
+      <path d="M 195.6635 263.631873 
+L 509.6235 263.631873 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_60">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="266.834936" transform="rotate(-0 187.3635 266.834936)">Tox21_AhR | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_55">
+     <g id="line2d_60">
+      <path d="M 195.6635 252.508266 
+L 509.6235 252.508266 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_61">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="255.711329" transform="rotate(-0 187.3635 255.711329)">ClinTox | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_56">
+     <g id="line2d_61">
+      <path d="M 195.6635 241.384659 
+L 509.6235 241.384659 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_62">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="244.587721" transform="rotate(-0 187.3635 244.587721)">SIDER_cardiac | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_57">
+     <g id="line2d_62">
+      <path d="M 195.6635 230.261052 
+L 509.6235 230.261052 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_63">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="233.464114" transform="rotate(-0 187.3635 233.464114)">SIDER_cardiac | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_58">
+     <g id="line2d_63">
+      <path d="M 195.6635 219.137444 
+L 509.6235 219.137444 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_64">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="222.340507" transform="rotate(-0 187.3635 222.340507)">BACE | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_59">
+     <g id="line2d_64">
+      <path d="M 195.6635 208.013837 
+L 509.6235 208.013837 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_65">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="211.2169" transform="rotate(-0 187.3635 211.2169)">SIDER_hepatobiliary | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_60">
+     <g id="line2d_65">
+      <path d="M 195.6635 196.89023 
+L 509.6235 196.89023 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_66">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="200.093292" transform="rotate(-0 187.3635 200.093292)">ToxCast_AhR | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_61">
+     <g id="line2d_66">
+      <path d="M 195.6635 185.766623 
+L 509.6235 185.766623 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_67">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="188.969685" transform="rotate(-0 187.3635 188.969685)">Tox21_AhR | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_62">
+     <g id="line2d_67">
+      <path d="M 195.6635 174.643015 
+L 509.6235 174.643015 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_68">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="177.846078" transform="rotate(-0 187.3635 177.846078)">BACE | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_63">
+     <g id="line2d_68">
+      <path d="M 195.6635 163.519408 
+L 509.6235 163.519408 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_69">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="166.722471" transform="rotate(-0 187.3635 166.722471)">BACE | RandomForest | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_64">
+     <g id="line2d_69">
+      <path d="M 195.6635 152.395801 
+L 509.6235 152.395801 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_70">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="155.598863" transform="rotate(-0 187.3635 155.598863)">SIDER_cardiac | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_65">
+     <g id="line2d_70">
+      <path d="M 195.6635 141.272194 
+L 509.6235 141.272194 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_71">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="144.475256" transform="rotate(-0 187.3635 144.475256)">SIDER_cardiac | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_66">
+     <g id="line2d_71">
+      <path d="M 195.6635 130.148586 
+L 509.6235 130.148586 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_72">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="133.351649" transform="rotate(-0 187.3635 133.351649)">ToxCast_AhR | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_67">
+     <g id="line2d_72">
+      <path d="M 195.6635 119.024979 
+L 509.6235 119.024979 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_73">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="122.228042" transform="rotate(-0 187.3635 122.228042)">ToxCast_AhR | RandomForest | iso</text>
+     </g>
+    </g>
+    <g id="ytick_68">
+     <g id="line2d_73">
+      <path d="M 195.6635 107.901372 
+L 509.6235 107.901372 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_74">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="111.104434" transform="rotate(-0 187.3635 111.104434)">BACE | LightGBM | iso</text>
+     </g>
+    </g>
+    <g id="ytick_69">
+     <g id="line2d_74">
+      <path d="M 195.6635 96.777765 
+L 509.6235 96.777765 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_75">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="99.980827" transform="rotate(-0 187.3635 99.980827)">BACE | XGBoost | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_70">
+     <g id="line2d_75">
+      <path d="M 195.6635 85.654157 
+L 509.6235 85.654157 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_76">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="88.85722" transform="rotate(-0 187.3635 88.85722)">BACE | LightGBM | noniso</text>
+     </g>
+    </g>
+    <g id="ytick_71">
+     <g id="line2d_76">
+      <path d="M 195.6635 74.53055 
+L 509.6235 74.53055 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_77">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="77.733613" transform="rotate(-0 187.3635 77.733613)">SIDER_hepatobiliary | XGBoost | iso</text>
+     </g>
+    </g>
+    <g id="ytick_72">
+     <g id="line2d_77">
+      <path d="M 195.6635 63.406943 
+L 509.6235 63.406943 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_78">
+      <text style="fill: #262626; font: 8.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="187.3635" y="66.610005" transform="rotate(-0 187.3635 66.610005)">SIDER_cardiac | LightGBM | noniso</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 431.685512 857.6325 
+L 209.934409 857.6325 
+L 209.934409 848.733614 
+L 431.685512 848.733614 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 431.685512 846.508893 
+L 313.996862 846.508893 
+L 313.996862 837.610007 
+L 431.685512 837.610007 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 431.685512 835.385286 
+L 328.830989 835.385286 
+L 328.830989 826.4864 
+L 431.685512 826.4864 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 431.685512 824.261678 
+L 340.734278 824.261678 
+L 340.734278 815.362792 
+L 431.685512 815.362792 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 431.685512 813.138071 
+L 341.591156 813.138071 
+L 341.591156 804.239185 
+L 431.685512 804.239185 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 431.685512 802.014464 
+L 343.967118 802.014464 
+L 343.967118 793.115578 
+L 431.685512 793.115578 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 431.685512 790.890857 
+L 350.679614 790.890857 
+L 350.679614 781.991971 
+L 431.685512 781.991971 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 431.685512 779.767249 
+L 366.977942 779.767249 
+L 366.977942 770.868364 
+L 431.685512 770.868364 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 431.685512 768.643642 
+L 367.765986 768.643642 
+L 367.765986 759.744756 
+L 431.685512 759.744756 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 431.685512 757.520035 
+L 371.37529 757.520035 
+L 371.37529 748.621149 
+L 431.685512 748.621149 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 431.685512 746.396428 
+L 373.097165 746.396428 
+L 373.097165 737.497542 
+L 431.685512 737.497542 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 431.685512 735.27282 
+L 373.214848 735.27282 
+L 373.214848 726.373935 
+L 431.685512 726.373935 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 431.685512 724.149213 
+L 373.214848 724.149213 
+L 373.214848 715.250327 
+L 431.685512 715.250327 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 431.685512 713.025606 
+L 374.194668 713.025606 
+L 374.194668 704.12672 
+L 431.685512 704.12672 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 431.685512 701.901999 
+L 374.194668 701.901999 
+L 374.194668 693.003113 
+L 431.685512 693.003113 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 431.685512 690.778391 
+L 379.997817 690.778391 
+L 379.997817 681.879506 
+L 431.685512 681.879506 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 431.685512 679.654784 
+L 383.024152 679.654784 
+L 383.024152 670.755898 
+L 431.685512 670.755898 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 431.685512 668.531177 
+L 383.181112 668.531177 
+L 383.181112 659.632291 
+L 431.685512 659.632291 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 431.685512 657.40757 
+L 384.498444 657.40757 
+L 384.498444 648.508684 
+L 431.685512 648.508684 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 431.685512 646.283962 
+L 386.949428 646.283962 
+L 386.949428 637.385077 
+L 431.685512 637.385077 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 431.685512 635.160355 
+L 394.314189 635.160355 
+L 394.314189 626.261469 
+L 431.685512 626.261469 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 431.685512 624.036748 
+L 400.534703 624.036748 
+L 400.534703 615.137862 
+L 431.685512 615.137862 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 431.685512 612.913141 
+L 403.561885 612.913141 
+L 403.561885 604.014255 
+L 431.685512 604.014255 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 431.685512 601.789533 
+L 404.054761 601.789533 
+L 404.054761 592.890648 
+L 431.685512 592.890648 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 431.685512 590.665926 
+L 405.39197 590.665926 
+L 405.39197 581.76704 
+L 431.685512 581.76704 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 431.685512 579.542319 
+L 406.452258 579.542319 
+L 406.452258 570.643433 
+L 431.685512 570.643433 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 431.685512 568.418712 
+L 409.703284 568.418712 
+L 409.703284 559.519826 
+L 431.685512 559.519826 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 431.685512 557.295104 
+L 414.9498 557.295104 
+L 414.9498 548.396219 
+L 431.685512 548.396219 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 431.685512 546.171497 
+L 415.238955 546.171497 
+L 415.238955 537.272611 
+L 431.685512 537.272611 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 431.685512 535.04789 
+L 415.505763 535.04789 
+L 415.505763 526.149004 
+L 431.685512 526.149004 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 431.685512 523.924283 
+L 415.755306 523.924283 
+L 415.755306 515.025397 
+L 431.685512 515.025397 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 431.685512 512.800675 
+L 416.598243 512.800675 
+L 416.598243 503.90179 
+L 431.685512 503.90179 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 431.685512 501.677068 
+L 416.764044 501.677068 
+L 416.764044 492.778182 
+L 431.685512 492.778182 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 431.685512 490.553461 
+L 417.392908 490.553461 
+L 417.392908 481.654575 
+L 431.685512 481.654575 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 431.685512 479.429854 
+L 418.758331 479.429854 
+L 418.758331 470.530968 
+L 431.685512 470.530968 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 431.685512 468.306247 
+L 420.307692 468.306247 
+L 420.307692 459.407361 
+L 431.685512 459.407361 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 431.685512 457.182639 
+L 421.295085 457.182639 
+L 421.295085 448.283753 
+L 431.685512 448.283753 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 431.685512 446.059032 
+L 421.728103 446.059032 
+L 421.728103 437.160146 
+L 431.685512 437.160146 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 431.685512 434.935425 
+L 421.989339 434.935425 
+L 421.989339 426.036539 
+L 431.685512 426.036539 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 431.685512 423.811818 
+L 422.728055 423.811818 
+L 422.728055 414.912932 
+L 431.685512 414.912932 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 431.685512 412.68821 
+L 429.134762 412.68821 
+L 429.134762 403.789325 
+L 431.685512 403.789325 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 431.685512 401.564603 
+L 429.644027 401.564603 
+L 429.644027 392.665717 
+L 431.685512 392.665717 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 431.685512 390.440996 
+L 430.958045 390.440996 
+L 430.958045 381.54211 
+L 431.685512 381.54211 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #b44b4b; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 431.685512 379.317389 
+L 432.58736 379.317389 
+L 432.58736 370.418503 
+L 431.685512 370.418503 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 431.685512 368.193781 
+L 432.660258 368.193781 
+L 432.660258 359.294896 
+L 431.685512 359.294896 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 431.685512 357.070174 
+L 432.960337 357.070174 
+L 432.960337 348.171288 
+L 431.685512 348.171288 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 431.685512 345.946567 
+L 435.272379 345.946567 
+L 435.272379 337.047681 
+L 431.685512 337.047681 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 431.685512 334.82296 
+L 435.365804 334.82296 
+L 435.365804 325.924074 
+L 431.685512 325.924074 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 431.685512 323.699352 
+L 436.111536 323.699352 
+L 436.111536 314.800467 
+L 431.685512 314.800467 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 431.685512 312.575745 
+L 437.083111 312.575745 
+L 437.083111 303.676859 
+L 431.685512 303.676859 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 431.685512 301.452138 
+L 440.212479 301.452138 
+L 440.212479 292.553252 
+L 431.685512 292.553252 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 431.685512 290.328531 
+L 440.212479 290.328531 
+L 440.212479 281.429645 
+L 431.685512 281.429645 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 431.685512 279.204923 
+L 440.264579 279.204923 
+L 440.264579 270.306038 
+L 431.685512 270.306038 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 431.685512 268.081316 
+L 448.110009 268.081316 
+L 448.110009 259.18243 
+L 431.685512 259.18243 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 431.685512 256.957709 
+L 449.717926 256.957709 
+L 449.717926 248.058823 
+L 431.685512 248.058823 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 431.685512 245.834102 
+L 450.30799 245.834102 
+L 450.30799 236.935216 
+L 431.685512 236.935216 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 431.685512 234.710494 
+L 450.477929 234.710494 
+L 450.477929 225.811609 
+L 431.685512 225.811609 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 431.685512 223.586887 
+L 458.122543 223.586887 
+L 458.122543 214.688001 
+L 431.685512 214.688001 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 431.685512 212.46328 
+L 458.275841 212.46328 
+L 458.275841 203.564394 
+L 431.685512 203.564394 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 431.685512 201.339673 
+L 460.343301 201.339673 
+L 460.343301 192.440787 
+L 431.685512 192.440787 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 431.685512 190.216065 
+L 463.183553 190.216065 
+L 463.183553 181.31718 
+L 431.685512 181.31718 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 431.685512 179.092458 
+L 470.071901 179.092458 
+L 470.071901 170.193572 
+L 431.685512 170.193572 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 431.685512 167.968851 
+L 471.423977 167.968851 
+L 471.423977 159.069965 
+L 431.685512 159.069965 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 431.685512 156.845244 
+L 471.514506 156.845244 
+L 471.514506 147.946358 
+L 431.685512 147.946358 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 431.685512 145.721636 
+L 475.705467 145.721636 
+L 475.705467 136.822751 
+L 431.685512 136.822751 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 431.685512 134.598029 
+L 477.104605 134.598029 
+L 477.104605 125.699143 
+L 431.685512 125.699143 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 431.685512 123.474422 
+L 477.325987 123.474422 
+L 477.325987 114.575536 
+L 431.685512 114.575536 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 431.685512 112.350815 
+L 482.533012 112.350815 
+L 482.533012 103.451929 
+L 431.685512 103.451929 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 431.685512 101.227208 
+L 486.317591 101.227208 
+L 486.317591 92.328322 
+L 431.685512 92.328322 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 431.685512 90.1036 
+L 491.867324 90.1036 
+L 491.867324 81.204714 
+L 431.685512 81.204714 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 431.685512 78.979993 
+L 492.868376 78.979993 
+L 492.868376 70.081107 
+L 431.685512 70.081107 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 431.685512 67.856386 
+L 495.352591 67.856386 
+L 495.352591 58.9575 
+L 431.685512 58.9575 
+z
+" clip-path="url(#p5c1f780137)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_78">
+    <path d="M 431.685512 897.56625 
+L 431.685512 19.02375 
+" clip-path="url(#p5c1f780137)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 195.6635 897.56625 
+L 195.6635 19.02375 
+" style="fill: none; stroke: #cccccc; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 509.6235 897.56625 
+L 509.6235 19.02375 
+" style="fill: none; stroke: #cccccc; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 195.6635 897.56625 
+L 509.6235 897.56625 
+" style="fill: none; stroke: #cccccc; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 195.6635 19.02375 
+L 509.6235 19.02375 
+" style="fill: none; stroke: #cccccc; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_79">
+    <text style="fill: #262626; font: 8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="352.6435" y="13.02375" transform="rotate(-0 352.6435 13.02375)">Endpoint-dependent effect of full curation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5c1f780137">
+   <rect x="195.6635" y="19.02375" width="313.96" height="878.5425"/>
+  </clipPath>
+ </defs>
+</svg>

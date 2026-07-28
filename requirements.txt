@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+requests
+joblib
+tqdm
+openpyxl
+pyarrow
+rdkit
+xgboost
+lightgbm
+torch

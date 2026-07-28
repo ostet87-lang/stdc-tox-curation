@@ -1,0 +1,13 @@
+dataset,median_rank,p05,p95,rank_range
+BACE,1.0,1.0,2.0,10
+BBBP,5.0,2.0,7.0,8
+ClinTox,11.0,8.0,12.0,9
+HIV,12.0,6.0,12.0,11
+SIDER_cardiac,4.0,4.0,9.0,8
+SIDER_hepatobiliary,2.0,1.0,6.0,8
+SIDER_renal,3.0,3.0,8.0,7
+Tox21_ARE,6.0,3.0,6.0,5
+Tox21_AhR,7.0,4.0,8.0,7
+Tox21_p53,10.0,6.0,11.0,11
+ToxCast_AhR,9.0,9.0,12.0,7
+ToxCast_Aromatase,8.0,7.0,11.0,5

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the associated manuscript or repository."
+title: "Toxicity Data Curation Reproducibility Study"
+authors:
+  - family-names: "Zhu"
+    given-names: "Wenjie"
+date-released: "2026-07-27"
+license: "MIT"
